@@ -4,7 +4,8 @@ defmodule App.MixProject do
 
   def project do
     [
-      app: :codecrafters_redis,
+      # app: :codecrafters_redis,
+      app: :example_redis,
       version: "1.0.0",
       elixir: "~> 1.18",
       start_permanent: Mix.env() == :prod,
@@ -16,7 +17,7 @@ defmodule App.MixProject do
   # Run "mix help compile.app" to learn about applications.
   def application do
     [
-      extra_applications: [:logger],
+      extra_applications: [:logger, :runtime_tools, :observer, :wx],
       mod: {Server, []}
     ]
   end
