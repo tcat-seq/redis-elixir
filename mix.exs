@@ -4,8 +4,7 @@ defmodule App.MixProject do
 
   def project do
     [
-      # app: :codecrafters_redis,
-      app: :example_redis,
+      app: :codecrafters_redis,
       version: "1.0.0",
       elixir: "~> 1.18",
       start_permanent: Mix.env() == :prod,
